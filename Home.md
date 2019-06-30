@@ -1,1 +1,1 @@
-Welcome to the mindbody-integration wiki!Hello Bug Hunter...!!
+Welcome to the mindbody-integration wiki!
